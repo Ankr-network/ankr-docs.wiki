@@ -1,14 +1,15 @@
-DO NOT MESS WITH THIS FILE!!
+# DO NOT MESS WITH THIS FILE!!
 
 Many have tried and it has not ended well. 
 
+In particular, do not mess with the `baseurl`.
+
 Ensure that your file has settings as below before merging. 
 
-:::note
+Note: 
 
-Algolia API key has been edited for privacy
+_Algolia API key has been edited for privacy_
 
-:::
 
 The valid settings are as follows:
 
