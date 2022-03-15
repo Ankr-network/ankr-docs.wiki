@@ -1,7 +1,6 @@
 
 This page explains how to add a new page to the docs as well as how to add a group of related pages.
 
-# Add a new page
 
 ## Create a new page
 
