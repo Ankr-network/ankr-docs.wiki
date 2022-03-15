@@ -14,7 +14,7 @@ The **id** is a unique identifier for the page that is used to locate your file 
 
 For Example:
 
-``
+```
 ---
 title: Crypto Nights
 id: crypto-nights
@@ -48,6 +48,7 @@ aboutSidebar: [
     },
     ],
 ```
+
 You can see how this looks here https://www.ankr.com/docs/About/
 
 2. Here is how to add a dropdown of related items
