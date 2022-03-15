@@ -25,8 +25,6 @@ id: crypto-nights
 
 `Sidebars.js` is the file that creates the side navigation for sections on the site. It lives at the root of the project. The Sidebar is a hierarchy of categories, doc links, and other hyperlinks.
 
-![sidebars.js](https://imgur.com/m4xtbrt)
-
 The Sidebar items we use are of the following types:
 
 Doc: link to a doc page
