@@ -27,9 +27,9 @@ id: crypto-nights
 
 The Sidebar items we use are of the following types:
 
-Doc: link to a doc page
-Link: link to any internal or external page
-Category: creates a dropdown of sidebar items
+* Doc: link to a doc page
+* Link: link to any internal or external page
+* Category: creates a dropdown of sidebar items
 
 1. Here is a very simple sidebar item with only one 'doc' item. 
 
