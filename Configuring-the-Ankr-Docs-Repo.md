@@ -13,6 +13,10 @@
 1. Launch VSCode on your desktop, and close the _“Welcome”_ page. <br>
 2. From the menu bar at the top of the page, select: **Terminal > New Terminal**. <br>
 3. Create a new directory (folder) to store repositories, then move into it: `mkdir my-repos && cd my-repos`<br>
+4. Install the essential command line tools and packages: <br>
+    ```shell
+    # Install Git, NodeJS, and Yarn 
+    npm i git@latest && npm i nodejs@latest && npm i yarn@latest
     
 ## 02 Configuring the Repository
 
@@ -37,12 +41,8 @@
     npx create-docusaurus@latest ankr-docs https://github.com/johnsmith-ankr/ankr-docs.git 
     cd ankr-docs
     ```   
-4. Install the essential command line tools and packages: <br>
-    ```shell
-    # Install Git, NodeJS, and Yarn 
-    npm i git@latest && npm i nodejs@latest && npm i yarn@latest
     ```
-5. Configure **Git**: <br>
+4. Configure **Git**: <br>
     a. Username: `git config --global user.name [Github Username]` <br>
     b. Email address: `git config --global user.email [Github Email]` <br>
     ```shell
@@ -50,7 +50,7 @@
     git config --global user.name johnsmith-ankr 
     git config --global user.email john.smith@ankr.com
     ```
-6. Build the static components: `yarn build`
+5. Build the static components: `yarn build`
 
 ## 03 Setting the Remote Origin and Upstream
 
