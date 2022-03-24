@@ -17,7 +17,15 @@
     ```shell
     # Install Git, NodeJS, and Yarn 
     npm i git@latest && npm i nodejs@latest && npm i yarn@latest
-    
+5. Configure **Git**: <br>
+    a. Username: `git config --global user.name [Github Username]` <br>
+    b. Email address: `git config --global user.email [Github Email]` <br>
+    ```shell
+    # Example
+    git config --global user.name johnsmith-ankr 
+    git config --global user.email john.smith@ankr.com
+    ```
+
 ## 02 Configuring the Repository
 
 ### 2.1 Fork the Ankr Docs Repo
@@ -41,16 +49,7 @@
     npx create-docusaurus@latest ankr-docs https://github.com/johnsmith-ankr/ankr-docs.git 
     cd ankr-docs
     ```   
-    ```
-4. Configure **Git**: <br>
-    a. Username: `git config --global user.name [Github Username]` <br>
-    b. Email address: `git config --global user.email [Github Email]` <br>
-    ```shell
-    # Example
-    git config --global user.name johnsmith-ankr 
-    git config --global user.email john.smith@ankr.com
-    ```
-5. Build the static components: `yarn build`
+4. Build the static components: `yarn build`
 
 ## 03 Setting the Remote Origin and Upstream
 
